@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "523155222309",
+    "project_id": "smart-study-companion-21a25",
+    "storage_bucket": "smart-study-companion-21a25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523155222309:android:694ba57a9f0bcaa7ae74cc",
+        "android_client_info": {
+          "package_name": "com.example.smart_study_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvmRGuTR-qmf7YLw7WgxV1cL3MEMQF8Lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
