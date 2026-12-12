@@ -1,0 +1,29 @@
+
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-study-companion-21a25",
+          "appId": "1:523155222309:android:694ba57a9f0bcaa7ae74cc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-study-companion-21a25",
+          "configurations": {
+            "android": "1:523155222309:android:694ba57a9f0bcaa7ae74cc",
+            "ios": "1:523155222309:ios:3430d40dfbb4e29cae74cc",
+            "macos": "1:523155222309:ios:3430d40dfbb4e29cae74cc",
+            "web": "1:523155222309:web:18c79992be32fe2bae74cc",
+            "windows": "1:523155222309:web:dc01f77f19d948b2ae74cc"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
